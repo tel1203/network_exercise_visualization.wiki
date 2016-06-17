@@ -86,14 +86,13 @@ $ sudo ifup eth0
 ```
 
 ## 2.3 最新の状態にアップデートする
-パッケージの情報をダウンロード
 
 ```text
+パッケージの情報をダウンロード
 $ sudo apt-get update
 最新のバージョンに更新
 $ sudo apt-get upgrade
 ```
 
+![シリアル接続](wiki/img/serial.jpg)
 
-
-![serial](img/serial.jpg "シリアル接続")
