@@ -21,14 +21,14 @@
 
 ## 起動ディスクの作成
 
-- SDメモリカードをPCに接続
-- Win32 Disk Imagerを起動
-- Raspbianのimgファイルを指定
-- SDメモリカードのドライブを指定
-- Writeボタンを選択
+1. SDメモリカードをPCに接続
+2. Win32 Disk Imagerを起動
+3. Raspbianのimgファイルを指定
+4. SDメモリカードのドライブを指定
+5. Writeボタンを選択
 
 ## Raspbianの起動
 
-- SDメモリカードをRaspberry Piに接続
-- 電源投入
+1. SDメモリカードをRaspberry Piに接続
+2. 電源投入
 
