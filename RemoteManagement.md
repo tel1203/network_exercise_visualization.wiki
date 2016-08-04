@@ -94,7 +94,5 @@ $ sudo apt-get update
 $ sudo apt-get upgrade
 ```
 
-![シリアル接続](img/serial.jpg)
-
 ![シリアル接続](img/serial.png)
 
